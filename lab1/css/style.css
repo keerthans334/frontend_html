@@ -1,0 +1,95 @@
+a,.submit{
+    padding: 40px;
+    border:2px solid #0000;
+    border-radius: 10px;
+    margin-left:50px;
+    margin-right: auto;
+    margin-top: 50px;
+    display: inline-block;
+    height: 10px;
+    border-color: rgb(11, 7, 1);
+    font-size: 40px;
+    font-weight: 400;
+    text-align: center;
+
+}
+.link{
+   text-align: center;
+}
+a:hover{
+    background-color: rgb(116, 116, 213);
+    box-shadow:0 10px 20px rgba(0, 0, 0, 0.2);
+}
+p{
+    text-align: center;
+    font-size: 35px;
+    font-family: 'Times New Roman';
+    font-weight: bold;
+    
+}
+.image{
+    text-align: center;
+}
+footer{
+    text-align: center;
+}
+.low{
+    font-weight: 100;
+}
+.admission_form{
+    text-align: center;
+}
+table,th,td{ 
+    padding: 8px;;
+    border:2px solid black;
+    border-radius: 5px;
+    vertical-align: middle;
+}
+.academic_table{
+    align-items: center;
+}
+th{
+    background-color: bisque;
+}
+table{
+    margin-left: auto;
+    margin-right: auto;
+}
+.admission_form{
+    margin-left: auto;
+    margin-right: auto;
+}
+.submit:hover{
+    background-color: rgb(60, 20, 117);
+      box-shadow:0 10px 20px rgba(0, 0, 0, 0.2);;
+     color: aliceblue;
+}
+.submit{
+    padding-top: 0px;
+     border-radius: 50px;
+     text-align: center;
+     margin-left: 100px;
+}
+form,label,input,select{
+     padding: 8px;;
+    border:2px solid black;
+    border-radius: 5px;
+    vertical-align: middle;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    font-size: larger;
+}
+select{
+    margin-top: 10px;
+}
+.btn{
+     border-color: rgb(11, 7, 1);
+    font-size: 40px;
+    font-weight: 400;
+    text-align: center;
+     border:2px solid #0000;
+    border-radius: 10px;
+    background: #5f36b8;
+    color: aliceblue;
+    box-shadow:0 10px 20px rgba(0, 0, 0, 0.2);
+}
